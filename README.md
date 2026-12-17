@@ -24,4 +24,4 @@ Currently building Java, backend, Web dev projects and improving problem-solving
 
 ## 💻  Tech Stack 
 
-![Tech Stack](https://skillicons.dev/icons?i=java,mysql,html,css,js,react,nodejs)
+![Tech Stack](https://skillicons.dev/icons?i=java,mysql,html,css,js,react,nodejs,python,linux,ubuntu)
