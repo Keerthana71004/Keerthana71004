@@ -25,21 +25,3 @@ Currently building Java, backend, Web dev projects and improving problem-solving
 ## 💻  Tech Stack 
 
 ![Tech Stack](https://skillicons.dev/icons?i=java,mysql,html,css,js,react,nodejs,python,linux,ubuntu)
-
-## 📊 GitHub at a Glance
-
-<p align="center">
-  <img src="assets/github-stats.svg" width="100%" />
-</p>
-
-## 💻 Top Languages by Commits
-
-<p align="center">
-  <img src="assets/language-stats.svg" width="80%" />
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="assets/streak-stats.svg" width="80%" />
-</p>
